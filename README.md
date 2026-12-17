@@ -28,3 +28,9 @@ Optional signing secrets: `ANDROID_KEYSTORE_B64`, `ANDROID_KS_PASS`, `ANDROID_KE
 ## Build locally
 - deb: `bash packaging/build-deb.sh`
 - apk: `gradle -p android assembleRelease` (JDK 17, Android SDK 34, Gradle 8.7)
+
+## License
+
+GNU General Public License v3.0. See [LICENSE](LICENSE).
+
+GitDesk's Linux app is built with PyQt6, which is distributed under the GPL v3, so the project is licensed GPL-3.0 rather than MIT.
