@@ -1,3 +1,5 @@
+**English** · [العربية](README.ar.md)
+
 # GitDesk
 Use an Android phone/tablet as a low-latency USB second monitor for Ubuntu/Linux.
 
